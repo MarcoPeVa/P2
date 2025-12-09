@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">P2 Parcelable</string>
+    <string name="lblTituloMain">Registro P2</string>
+    <string name="lblTitulo2">Datos Recibidos</string>
+    <string name="hint_nombre">Ingrese Nombre</string>
+    <string name="hint_correo">usuario@email.com</string>
+    <string name="hint_telefono">55 1234 5678</string>
+    <string name="btn_lanzar">Enviar Datos (Parcel)</string>
+</resources>
